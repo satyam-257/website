@@ -347,7 +347,7 @@
   toolingListingNotes: 'Support OpenAPI 3.0 with Jackson parser'
   compliance:
     config:
-      docs: https://github.com/networknt/json-schema-validator/blob/master/doc/config.md
+      docs: https://github.com/networknt/json-schema-validator/blob/master/doc/1.x/config.md
       instructions: 'set `handleNullableField` to `false`'
   lastUpdated: '2024-02-05'
 
@@ -821,7 +821,7 @@
       username: 'Stranger6667'
       platform: 'github'
   license: 'MIT'
-  source: 'https://github.com/Stranger6667/jsonschema-rs/tree/master/bindings/python'
+  source: 'https://github.com/Stranger6667/jsonschema/tree/master/crates/jsonschema-py'
   supportedDialects:
     draft: ['4', '6', '7']
   toolingListingNotes: "Python bindings to Rust's jsonschema crate"
