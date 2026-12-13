@@ -92,7 +92,7 @@
   links:
     - url: 'https://json-schema.org/understanding-json-schema/reference/array#unevaluateditems'
       title: Unevaluated Items
-    - url: 'https://json-schema.org/understanding-json-schema/reference/combining#schema-composition'
+    - url: 'https://json-schema.org/understanding-json-schema/reference/combining#allOf'
       title: Schema Composition
     - url: 'https://json-schema.org/draft/2020-12/json-schema-core#name-allof'
       title: Draft 2020-12
@@ -102,7 +102,7 @@
   links:
     - url: 'https://json-schema.org/understanding-json-schema/reference/array#unevaluateditems'
       title: Unevaluated Items
-    - url: 'https://json-schema.org/understanding-json-schema/reference/combining#schema-composition'
+    - url: 'https://json-schema.org/understanding-json-schema/reference/combining#anyOf'
       title: Schema Composition
     - url: 'https://json-schema.org/draft/2020-12/json-schema-core#name-anyof'
       title: Draft 2020-12
@@ -148,7 +148,7 @@
   vocabulary: [Applicator]
   learnjsonschemalink: 'https://www.learnjsonschema.com/2020-12/applicator/not'
   links:
-    - url: 'https://json-schema.org/understanding-json-schema/reference/combining#schema-composition'
+    - url: 'https://json-schema.org/understanding-json-schema/reference/combining#not'
       title: Schema Composition
     - url: 'https://json-schema.org/draft/2020-12/json-schema-core#name-not'
       title: Draft 2020-12
@@ -160,7 +160,7 @@
       title: Modeling a file system with JSON Schema
     - url: 'https://json-schema.org/understanding-json-schema/reference/array#unevaluateditems'
       title: Unevaluated Items
-    - url: 'https://json-schema.org/understanding-json-schema/reference/combining#schema-composition'
+    - url: 'https://json-schema.org/understanding-json-schema/reference/combining#oneOf'
       title: Schema Composition
     - url: 'https://json-schema.org/draft/2020-12/json-schema-core#name-oneof'
       title: Draft 2020-12
